@@ -67,7 +67,7 @@ tasks.withType<Test> {
 }
 
 dependencies {
-    implementation("ch.qos.logback:logback-classic:1.5.16")
+    implementation("ch.qos.logback:logback-classic:1.6.10")
 }
 
 tasks.withType<ShadowJar> {
